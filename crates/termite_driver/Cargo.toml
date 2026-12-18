@@ -1,0 +1,14 @@
+[package]
+name = "termite_driver"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+termite_span = { path = "../termite_span" }
+termite_diag = { path = "../termite_diag" }
+termite_lexer = { path = "../termite_lexer" }
+termite_parser = { path = "../termite_parser" }
+termite_ast = { path = "../termite_ast" }
+logos = "0.14"
+chumsky = "1.0"

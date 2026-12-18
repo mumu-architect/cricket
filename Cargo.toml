@@ -1,0 +1,32 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/termite_span",
+    "crates/termite_diag",
+    "crates/termite_lexer",
+    "crates/termite_parser",
+    "crates/termite_ast",
+    "crates/termite_driver",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Termite Team"]
+license = "MIT"
+
+[workspace.dependencies]
+# span
+rustc_hash = "1.1"
+
+# diag
+ariadne = "0.4"
+
+# lexer
+logos = "0.14"
+
+# parser
+chumsky = "1.0"
+
+# test / snapshot
+insta = "1.41"

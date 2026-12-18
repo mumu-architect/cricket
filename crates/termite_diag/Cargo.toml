@@ -1,0 +1,9 @@
+[package]
+name = "termite_diag"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ariadne.workspace = true
+termite_span = { path = "../termite_span" }

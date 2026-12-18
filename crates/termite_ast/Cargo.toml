@@ -1,0 +1,8 @@
+[package]
+name = "termite_ast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+termite_span = { path = "../termite_span" }
