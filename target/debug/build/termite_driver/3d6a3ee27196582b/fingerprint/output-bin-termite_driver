@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["chumsky","termite_ast","termite_lexer","termite_parser","termite_span"]}

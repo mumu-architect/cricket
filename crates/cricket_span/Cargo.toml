@@ -1,0 +1,8 @@
+[package]
+name = "cricket_span"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ariadne.workspace = true
+rustc-hash.workspace = true

@@ -2,12 +2,12 @@
 <module type="CPP_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_ast/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_diag/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_driver/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_lexer/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_parser/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/crates/termite_span/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_ast/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_diag/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_driver/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_lexer/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_parser/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cricket_span/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/target" />
     </content>
     <orderEntry type="inheritedJdk" />

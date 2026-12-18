@@ -73,6 +73,58 @@ dependencies = [
 ]
 
 [[package]]
+name = "cricket_ast"
+version = "0.1.0"
+dependencies = [
+ "cricket_span",
+]
+
+[[package]]
+name = "cricket_diag"
+version = "0.1.0"
+dependencies = [
+ "ariadne",
+ "cricket_span",
+]
+
+[[package]]
+name = "cricket_driver"
+version = "0.1.0"
+dependencies = [
+ "chumsky",
+ "cricket_ast",
+ "cricket_lexer",
+ "cricket_parser",
+ "cricket_span",
+]
+
+[[package]]
+name = "cricket_lexer"
+version = "0.1.0"
+dependencies = [
+ "cricket_span",
+ "logos",
+]
+
+[[package]]
+name = "cricket_parser"
+version = "0.1.0"
+dependencies = [
+ "chumsky",
+ "cricket_ast",
+ "cricket_lexer",
+ "cricket_span",
+]
+
+[[package]]
+name = "cricket_span"
+version = "0.1.0"
+dependencies = [
+ "ariadne",
+ "rustc-hash",
+]
+
+[[package]]
 name = "equivalent"
 version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -293,58 +345,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
-]
-
-[[package]]
-name = "termite_ast"
-version = "0.1.0"
-dependencies = [
- "termite_span",
-]
-
-[[package]]
-name = "termite_diag"
-version = "0.1.0"
-dependencies = [
- "ariadne",
- "termite_span",
-]
-
-[[package]]
-name = "termite_driver"
-version = "0.1.0"
-dependencies = [
- "chumsky",
- "termite_ast",
- "termite_lexer",
- "termite_parser",
- "termite_span",
-]
-
-[[package]]
-name = "termite_lexer"
-version = "0.1.0"
-dependencies = [
- "logos",
- "termite_span",
-]
-
-[[package]]
-name = "termite_parser"
-version = "0.1.0"
-dependencies = [
- "chumsky",
- "termite_ast",
- "termite_lexer",
- "termite_span",
-]
-
-[[package]]
-name = "termite_span"
-version = "0.1.0"
-dependencies = [
- "ariadne",
- "rustc-hash",
 ]
 
 [[package]]

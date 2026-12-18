@@ -1,0 +1,9 @@
+[package]
+name = "cricket_lexer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+logos.workspace = true
+cricket_span = { path = "../cricket_span" }

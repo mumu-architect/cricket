@@ -1,5 +1,15 @@
 
 fn main() {
     let x = 123;
-    return x+c;
+    let y = 1 + 2 * 3;
+    let z = 10 - 4 / 2 * 3;
+    let a = add(1 + 2);
+    println("crichet hello world!");
+    println!("{0} {1} {0}", "a", "b");
+    return x;
+}
+
+
+fn add(a,b){
+    return a+b;
 }

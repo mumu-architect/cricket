@@ -1,0 +1,10 @@
+[package]
+name = "cricket_diag"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ariadne.workspace = true
+cricket_span.workspace = true
+
+

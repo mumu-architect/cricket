@@ -1,0 +1,11 @@
+[package]
+name = "cricket_parser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chumsky.workspace = true
+cricket_ast = { path = "../cricket_ast" }
+cricket_lexer = { path = "../cricket_lexer" }
+cricket_span = { path = "../cricket_span" }

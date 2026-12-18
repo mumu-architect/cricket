@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["chumsky","cricket_ast","cricket_lexer","cricket_parser","cricket_span"]}

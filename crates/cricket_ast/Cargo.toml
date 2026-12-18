@@ -1,0 +1,8 @@
+[package]
+name = "cricket_ast"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cricket_span = { path = "../cricket_span" }

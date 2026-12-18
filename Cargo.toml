@@ -1,12 +1,12 @@
 [workspace]
 resolver = "3"
 members = [
-    "crates/termite_span",
-    "crates/termite_diag",
-    "crates/termite_lexer",
-    "crates/termite_parser",
-    "crates/termite_ast",
-    "crates/termite_driver",
+    "crates/cricket_span",
+    "crates/cricket_diag",
+    "crates/cricket_lexer",
+    "crates/cricket_parser",
+    "crates/cricket_ast",
+    "crates/cricket_driver",
 ]
 [workspace.package]
 version = "0.1.0"
@@ -15,17 +15,17 @@ license = "MIT"
 
 [workspace.dependencies]
 
-# diag
+# cricket_diag
 ariadne = "0.6"
 
-# span
-termite_span = { path = "crates/termite_span" }
+# cricket_span
+cricket_span = { path = "crates/cricket_span" }
 rustc-hash = "1.1"
 
 
-# lexer
+# cricket_lexer
 logos = "0.14"
 
-# parser
+# cricket_parser
 chumsky = "1.0.0-alpha.8"
 
