@@ -2,7 +2,7 @@
 name = "termite_span"
 version.workspace = true
 edition.workspace = true
-license.workspace = true
 
 [dependencies]
-rustc_hash.workspace = true
+ariadne.workspace = true
+rustc-hash.workspace = true

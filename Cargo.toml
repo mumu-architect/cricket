@@ -8,25 +8,24 @@ members = [
     "crates/termite_ast",
     "crates/termite_driver",
 ]
-
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
-authors = ["Termite Team"]
 license = "MIT"
 
 [workspace.dependencies]
-# span
-rustc_hash = "1.1"
 
 # diag
-ariadne = "0.4"
+ariadne = "0.6"
+
+# span
+termite_span = { path = "crates/termite_span" }
+rustc-hash = "1.1"
+
 
 # lexer
 logos = "0.14"
 
 # parser
-chumsky = "1.0"
+chumsky = "1.0.0-alpha.8"
 
-# test / snapshot
-insta = "1.41"

@@ -1,4 +1,5 @@
+
 fn main() {
     let x = 123;
-    return x;
+    return x+c;
 }

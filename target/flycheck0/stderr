@@ -1,0 +1,10 @@
+warning: unused dependency `termite_span`
+ --> crates\termite_lexer\Cargo.toml:9:1
+  |
+9 | termite_span = { path = "../termite_span" }
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `termite_span`
+warning: `termite_lexer` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s

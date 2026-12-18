@@ -1,35 +1,34 @@
-use ariadne::{Color, Fmt, Label, Report, ReportKind, Source};
-use termite_span::source::SourceMap;
-use termite_span::span::Span;
+use ariadne::{Color, Label, Report, ReportKind, Source};
 
 use crate::diagnostic::{DiagKind, Diagnostic};
 
-pub fn render(report: &Diagnostic, srcmap: &SourceMap) {
-    let kind = match report.kind {
+pub fn report_diagnostic(diag: &Diagnostic, source_name: &str, source_text: &str) {
+    let kind = match diag.kind {
         DiagKind::Error => ReportKind::Error,
         DiagKind::Warning => ReportKind::Warning,
-        DiagKind::Note => ReportKind::Note,
+        DiagKind::Note => ReportKind::Advice,
     };
 
-    if let Some(span) = report.span {
-        let sf = srcmap.get(span.start.file).unwrap();
-        let src = Source::from(&sf.text);
-        let mut rep = Report::build(kind, (), span.start.offset)
-            .with_message(&report.message);
+    let span = diag.span.clone().unwrap_or_else(|| {
+        termite_span::span::Span::new(source_name, 0, 0)
+    });
 
-        rep.add_label(
-            Label::new(span.start.offset..span.end.offset)
-                .with_color(Color::Red),
-        );
-        for (s, msg) in &report.labels {
-            rep.add_label(
-                Label::new(s.start.offset..s.end.offset)
-                    .with_message(msg)
-                    .with_color(Color::Yellow),
-            );
-        }
-        rep.finish().print_source(&src).unwrap();
-    } else {
-        eprintln!("{}", report.message);
+    let mut builder = Report::build(kind, span.clone())
+        .with_message(diag.message.clone());
+
+    builder = builder.with_label(
+        Label::new(span.clone())
+            .with_message("这里发生了问题")
+            .with_color(Color::Red),
+    );
+
+    for note in &diag.notes {
+        builder = builder.with_note(note.clone());
     }
+
+    let report = builder.finish();
+
+    let cache = (span.file.clone(), Source::from(source_text));
+    let _ = report.eprint(cache);
 }
+
